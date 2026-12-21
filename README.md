@@ -1,6 +1,6 @@
 # ProjectDD
 
-MATA - Schodki
+MATA - Prawy do lewego
 
 1. Wielka Plaża w sercu miasta
 2. Pokaż mi gdzie masz tak
